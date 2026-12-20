@@ -55,4 +55,5 @@ The raw WRF output is approximately 4.5 TB and is not uploaded.
 | SMCI | A 1 km daily soil moisture dataset over China based on in-situ measurement (2000-2022) | 1 km | SM | http://data.tpdc.ac.cn |
 | CERES | CERES satellite radiation product | 1° | SWUP, SWDN, LWUP, LWDN | [URL/DOI] |
 
+MODIS TSK (MOD11C3): https://www.earthdata.nasa.gov/data/catalog/lpcloud-mod11c3-061.
 Input data: ERA5 https://cds.climate.copernicus.eu/datasets; MODIS MCD12Q1 V061 https://www.earthdata.nasa.gov/data/catalog/lpcloud-mcd12q1-061; GLASS01D01 V60 https://glass.hku.hk/download.html; GLASS0E0V40 https://glass.hku.hk/download.html.
