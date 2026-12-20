@@ -42,10 +42,10 @@ The raw WRF output is approximately 4.5 TB and is not uploaded.
 
 | Abbreviation | Full name/description | Resolution | Validation variables | Access link/DOI |
 |---|---|---:|---|---|
-| CHM_PRE | China Meteorological Precipitation dataset | 0.1° | PR | [URL/DOI] |
+| CHM_PRE | CHM_PRE V2: An upgraded high-precision gridded precipitation dataset for the Chinese mainland considering spatial autocorrelation and covariates | 0.1° | PR |  http://data.tpdc.ac.cn |
 | GPM | GPM IMERG Final Precipitation L3 1 month 0.1 degree x 0.1 degree V07 (GPM_​3IMERGM) | 0.1° | PR | https://www.earthdata.nasa.gov/data/catalog/ges-disc-gpm-3imergm-07 |
-| CRU-D | Delta-downscaled CRU/WorldClim dataset | 1 km | PR, T2M | [URL/DOI] |
-| CMFD | China Meteorological Forcing Dataset | 0.1° | PR, T2M, WIND | [URL/DOI] |
+| CRU-D | 1-km monthly precipitation dataset for China (1901-2025)/1-km monthly mean temperature dataset for china (1901-2025) | 1 km | PR, T2M | http://data.tpdc.ac.cn |
+| CMFD | China meteorological forcing dataset v2.0 (1951-2024) | 0.1° | PR, T2M, WIND | http://data.tpdc.ac.cn |
 | ChinaMet | China Meteorological multi-source fused dataset | 1 km | PR, T2M, WIND | [URL/DOI] |
 | CN05.1 | CN05.1 gridded observation dataset | 0.25° | PR, T2M, WIND | [URL/DOI] |
 | GLDAS | GLDAS Noah Land Surface Model L4 monthly 0.25 x 0.25 degree V2.1 (GLDAS_NOAH025_M) | 0.25° | T2M, E, H, SM, WIND, SWUP, SWDN, LWUP, LWDN | https://disc.gsfc.nasa.gov/datasets/GLDAS_NOAH025_M_2.1/summary?keywords=GLDAS_NOAH025_M_2.1 |
