@@ -1,5 +1,4 @@
 # wrf-scheme-eval-cechina
-# wrf-scheme-eval-cechina
 
 Paper data repository
 
