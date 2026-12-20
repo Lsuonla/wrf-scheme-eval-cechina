@@ -43,16 +43,16 @@ The raw WRF output is approximately 4.5 TB and is not uploaded.
 | Abbreviation | Full name/description | Resolution | Validation variables | Access link/DOI |
 |---|---|---:|---|---|
 | CHM_PRE | China Meteorological Precipitation dataset | 0.1° | PR | [URL/DOI] |
-| GPM | Global Precipitation Measurement | 0.1° | PR | [URL/DOI] |
+| GPM | GPM IMERG Final Precipitation L3 1 month 0.1 degree x 0.1 degree V07 (GPM_​3IMERGM) | 0.1° | PR | https://www.earthdata.nasa.gov/data/catalog/ges-disc-gpm-3imergm-07 |
 | CRU-D | Delta-downscaled CRU/WorldClim dataset | 1 km | PR, T2M | [URL/DOI] |
 | CMFD | China Meteorological Forcing Dataset | 0.1° | PR, T2M, WIND | [URL/DOI] |
 | ChinaMet | China Meteorological multi-source fused dataset | 1 km | PR, T2M, WIND | [URL/DOI] |
 | CN05.1 | CN05.1 gridded observation dataset | 0.25° | PR, T2M, WIND | [URL/DOI] |
-| GLDAS | Global Land Data Assimilation System | 0.25° | T2M, E, H, SM, WIND, SWUP, SWDN, LWUP, LWDN | [URL/DOI] |
-| GLEAM | Global Land Evaporation Amsterdam Model | 0.1° | E, H, SM | [URL/DOI] |
+| GLDAS | GLDAS Noah Land Surface Model L4 monthly 0.25 x 0.25 degree V2.1 (GLDAS_NOAH025_M) | 0.25° | T2M, E, H, SM, WIND, SWUP, SWDN, LWUP, LWDN | https://disc.gsfc.nasa.gov/datasets/GLDAS_NOAH025_M_2.1/summary?keywords=GLDAS_NOAH025_M_2.1 |
+| GLEAM | Global Land Evaporation Amsterdam Model 4.3a | 0.1° | E, H, SM | https://www.gleam.eu/ |
 | AML-ET | Multi-source evapotranspiration fusion product | 0.1° | E | [URL/DOI] |
 | CoSEB | CoSEB-based surface energy balance fusion product | 0.05° | H, SWUP, SWDN, LWUP, LWDN | [URL/DOI] |
 | SMCI | 1 km soil moisture fusion product | 1 km | SM | [URL/DOI] |
 | CERES | CERES satellite radiation product | 1° | SWUP, SWDN, LWUP, LWDN | [URL/DOI] |
 
-Input data: ERA5 [URL/DOI]; MODIS MCD12Q1 V061 [URL/DOI]; GLASS01D01 V60 [URL/DOI]; GLASS0E0V40 [URL/DOI].
+Input data: ERA5 https://cds.climate.copernicus.eu/datasets; MODIS MCD12Q1 V061 https://www.earthdata.nasa.gov/data/catalog/lpcloud-mcd12q1-061; GLASS01D01 V60 https://glass.hku.hk/download.html; GLASS0E0V40 https://glass.hku.hk/download.html.
